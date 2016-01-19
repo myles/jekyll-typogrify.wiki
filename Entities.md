@@ -3,7 +3,7 @@ Convert special characters (excluding HTML tags) to HTML entities.
 **Input**:
 
 ```html
-<p>{{ "©" | entities }} {{ 'now' | date: "%Y" }} Myles Braithwaite.</p>
+<p>{{ "©" | entities }} {{ site.time | date: "%Y" }} Myles Braithwaite.</p>
 ```
 
 **Output**:
