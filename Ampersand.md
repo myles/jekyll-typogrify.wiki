@@ -1,4 +1,4 @@
-Surrounded an ampersand (i.e. &) it in a span with a styled class.
+Surrounded an ampersand (i.e. &) with a `<span>` with a styled class.
 
 **Input**:
 
