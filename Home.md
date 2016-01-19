@@ -1,7 +1,6 @@
 * [[Ampersand]]
 * [[Capitalisation]]
 * [[Entities]]
-* [[Improve]]
 * [[Initial Quotes]]
 * [[SmartyPants]]
 * [[Widont]]
