@@ -18,5 +18,6 @@ Surrounded an ampersand (i.e. &) with a `<span>` with a styled class.
 .amp {
     font-family: serif;
     font-style: italic;
+    color: #a9a9a9;
 }
 ```
