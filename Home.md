@@ -39,3 +39,4 @@ gems:
 * [[SmartyPants]]
 * [[Widont]]
 * [[Titlecase]]
+* [[Letter Spacing]]
