@@ -9,7 +9,7 @@ Surrounded an ampersand (i.e. &) with a `<span>` with a styled class.
 **Output**:
 
 ```html
-<p>This This <span class="amp">&amp;</span> That</p>
+<p>This <span class="amp">&amp;</span> That</p>
 ```
 
 **Example CSS**:
